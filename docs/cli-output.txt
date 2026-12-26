@@ -1,0 +1,20 @@
+TECHINSPECT - SYSTEM INVENTORY
+========================================
+Host: REDACTED
+OS: Windows AMD64
+OS version: 10.0.26300
+Processor: Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+CPU cores: 10 physical / 12 logical
+RAM: 7.75 GB (90.0% used)
+Disk partitions: 2
+NETWORK INTERFACES
+[Network details omitted for privacy]
+
+WINDOWS HARDWARE
+Motherboards: 1
+BIOS/UEFI: 1
+Physical disks: 2
+Memory modules: 1
+USB devices: 10
+
+JSON report saved: reports/demo-inventory-public.json

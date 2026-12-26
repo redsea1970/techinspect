@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="596" viewBox="0 0 1000 596">
+<rect width="100%" height="100%" rx="12" fill="#171923"/>
+<path d="M12 0h976a12 12 0 0 1 12 12v38H0V12A12 12 0 0 1 12 0" fill="#292d3e"/>
+<circle cx="24" cy="24" r="6" fill="#ff6b6b"/><circle cx="46" cy="24" r="6" fill="#ffd166"/><circle cx="68" cy="24" r="6" fill="#06d6a0"/>
+<text x="500" y="30" text-anchor="middle" fill="#e5e9f0" font-family="Arial" font-size="14">TechInspect ? CLI output</text>
+<text x="28" y="68" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">TECHINSPECT - SYSTEM INVENTORY</text>
+<text x="28" y="93" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">========================================</text>
+<text x="28" y="118" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">Host: REDACTED</text>
+<text x="28" y="143" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">OS: Windows AMD64</text>
+<text x="28" y="168" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">OS version: 10.0.26300</text>
+<text x="28" y="193" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">Processor: Intel64 Family 6 Model 154 Stepping 4, GenuineIntel</text>
+<text x="28" y="218" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">CPU cores: 10 physical / 12 logical</text>
+<text x="28" y="243" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">RAM: 7.75 GB (90.0% used)</text>
+<text x="28" y="268" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">Disk partitions: 2</text>
+<text x="28" y="293" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">NETWORK INTERFACES</text>
+<text x="28" y="318" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">[Network details omitted for privacy]</text>
+<text x="28" y="343" fill="#d8dee9" font-family="Consolas, monospace" font-size="16"></text>
+<text x="28" y="368" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">WINDOWS HARDWARE</text>
+<text x="28" y="393" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">Motherboards: 1</text>
+<text x="28" y="418" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">BIOS/UEFI: 1</text>
+<text x="28" y="443" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">Physical disks: 2</text>
+<text x="28" y="468" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">Memory modules: 1</text>
+<text x="28" y="493" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">USB devices: 10</text>
+<text x="28" y="518" fill="#d8dee9" font-family="Consolas, monospace" font-size="16"></text>
+<text x="28" y="543" fill="#d8dee9" font-family="Consolas, monospace" font-size="16">JSON report saved: reports/demo-inventory-public.json</text>
+</svg>

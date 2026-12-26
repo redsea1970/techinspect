@@ -1,0 +1,223 @@
+{
+    "collected_at":  "2026-12-25T15:00:56.783610+00:00",
+    "system":  {
+                   "hostname":  "REDACTED",
+                   "operating_system":  "Windows",
+                   "os_version":  "10.0.26300",
+                   "architecture":  "AMD64",
+                   "processor":  "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+                   "python_version":  "3.13.7"
+               },
+    "cpu":  {
+                "physical_cores":  10,
+                "logical_cores":  12,
+                "current_frequency_mhz":  1300.0
+            },
+    "memory":  {
+                   "total_bytes":  8322318336,
+                   "available_bytes":  861921280,
+                   "used_bytes":  7460397056,
+                   "percent_used":  89.6
+               },
+    "disks":  [
+                  {
+                      "device":  "C:\\",
+                      "mountpoint":  "C:\\",
+                      "filesystem":  "NTFS",
+                      "total_bytes":  254723223552,
+                      "used_bytes":  242569383936,
+                      "free_bytes":  12153839616,
+                      "percent_used":  95.2
+                  },
+                  {
+                      "device":  "D:\\",
+                      "mountpoint":  "D:\\",
+                      "filesystem":  "NTFS",
+                      "total_bytes":  500104687616,
+                      "used_bytes":  387516706816,
+                      "free_bytes":  112587980800,
+                      "percent_used":  77.5
+                  }
+              ],
+    "network":  [
+                    {
+                        "interface":  "Ethernet",
+                        "addresses":  [
+
+                                      ],
+                        "mac_addresses":  [
+
+                                          ]
+                    },
+                    {
+                        "interface":  "Loopback Pseudo-Interface 1",
+                        "addresses":  [
+
+                                      ],
+                        "mac_addresses":  [
+
+                                          ]
+                    },
+                    {
+                        "interface":  "hide.me",
+                        "addresses":  [
+
+                                      ],
+                        "mac_addresses":  [
+
+                                          ]
+                    },
+                    {
+                        "interface":  "Р‘РµСЃРїСЂРѕРІРѕРґРЅР°СЏ СЃРµС‚СЊ",
+                        "addresses":  [
+
+                                      ],
+                        "mac_addresses":  [
+
+                                          ]
+                    },
+                    {
+                        "interface":  "РџРѕРґРєР»СЋС‡РµРЅРёРµ РїРѕ Р»РѕРєР°Р»СЊРЅРѕР№ СЃРµС‚Рё* 1",
+                        "addresses":  [
+
+                                      ],
+                        "mac_addresses":  [
+
+                                          ]
+                    },
+                    {
+                        "interface":  "РџРѕРґРєР»СЋС‡РµРЅРёРµ РїРѕ Р»РѕРєР°Р»СЊРЅРѕР№ СЃРµС‚Рё* 2",
+                        "addresses":  [
+
+                                      ],
+                        "mac_addresses":  [
+
+                                          ]
+                    },
+                    {
+                        "interface":  "РЎРµС‚РµРІРѕРµ РїРѕРґРєР»СЋС‡РµРЅРёРµ Bluetooth",
+                        "addresses":  [
+
+                                      ],
+                        "mac_addresses":  [
+
+                                          ]
+                    }
+                ],
+    "windows_hardware":  {
+                             "memory_modules":  [
+                                                    {
+                                                        "Manufacturer":  "Shenzhen Longsys Electronics Co Ltd",
+                                                        "PartNumber":  "FD4AS3200C8GZH      ",
+                                                        "Capacity":  8589934592,
+                                                        "Speed":  3200,
+                                                        "ConfiguredClockSpeed":  3200
+                                                    }
+                                                ],
+                             "physical_disks":  [
+                                                    {
+                                                        "Model":  "FORESEE XP1000F256G",
+                                                        "Manufacturer":  "(Standard disk drives)",
+                                                        "InterfaceType":  "SCSI",
+                                                        "MediaType":  "Fixed hard disk media",
+                                                        "Size":  256052966400,
+                                                        "Status":  "OK"
+                                                    },
+                                                    {
+                                                        "Model":  "Seagate FreeAgent GoFlex USB Device",
+                                                        "Manufacturer":  "(Standard disk drives)",
+                                                        "InterfaceType":  "USB",
+                                                        "MediaType":  "External hard disk media",
+                                                        "Size":  500105249280,
+                                                        "Status":  "OK"
+                                                    }
+                                                ],
+                             "baseboard":  [
+                                               {
+                                                   "Manufacturer":  "F-Plus Mobile LLC",
+                                                   "Product":  "f+ FLAPTOP I-SERIES",
+                                                   "Version":  "Default string"
+                                               }
+                                           ],
+                             "usb_devices":  [
+                                                 {
+                                                     "Name":  "Generic SuperSpeed USB Hub",
+                                                     "Manufacturer":  "(Standard USB HUBs)",
+                                                     "Status":  "OK",
+                                                     "VendorId":  "05E3",
+                                                     "ProductId":  "0626"
+                                                 },
+                                                 {
+                                                     "Name":  "USB Mass Storage Device",
+                                                     "Manufacturer":  "Compatible USB storage device",
+                                                     "Status":  "OK",
+                                                     "VendorId":  "0BC2",
+                                                     "ProductId":  "5021"
+                                                 },
+                                                 {
+                                                     "Name":  "Intel(R) USB 3.10 eXtensible Host Controller - 1.20 (Microsoft)",
+                                                     "Manufacturer":  "Generic USB xHCI Host Controller",
+                                                     "Status":  "OK",
+                                                     "VendorId":  null,
+                                                     "ProductId":  null
+                                                 },
+                                                 {
+                                                     "Name":  "Generic USB Hub",
+                                                     "Manufacturer":  "(Standard USB HUBs)",
+                                                     "Status":  "OK",
+                                                     "VendorId":  "05E3",
+                                                     "ProductId":  "0610"
+                                                 },
+                                                 {
+                                                     "Name":  "USB Root Hub (USB 3.0)",
+                                                     "Manufacturer":  "(Standard USB HUBs)",
+                                                     "Status":  "OK",
+                                                     "VendorId":  null,
+                                                     "ProductId":  null
+                                                 },
+                                                 {
+                                                     "Name":  "USB Composite Device",
+                                                     "Manufacturer":  "(Standard USB Host Controller)",
+                                                     "Status":  "OK",
+                                                     "VendorId":  "046D",
+                                                     "ProductId":  "C534"
+                                                 },
+                                                 {
+                                                     "Name":  "USB Composite Device",
+                                                     "Manufacturer":  "(Standard USB Host Controller)",
+                                                     "Status":  "OK",
+                                                     "VendorId":  "0BDA",
+                                                     "ProductId":  "5830"
+                                                 },
+                                                 {
+                                                     "Name":  "USBip 3.X Emulated Host Controller",
+                                                     "Manufacturer":  "USBIP-WIN2",
+                                                     "Status":  "OK",
+                                                     "VendorId":  null,
+                                                     "ProductId":  null
+                                                 },
+                                                 {
+                                                     "Name":  "Realtek USB 2.0 Card Reader",
+                                                     "Manufacturer":  "Realtek Semiconductor Corp.",
+                                                     "Status":  "OK",
+                                                     "VendorId":  "0BDA",
+                                                     "ProductId":  "0129"
+                                                 },
+                                                 {
+                                                     "Name":  "USB Root Hub (USB 3.0)",
+                                                     "Manufacturer":  "(Standard USB HUBs)",
+                                                     "Status":  "OK",
+                                                     "VendorId":  null,
+                                                     "ProductId":  null
+                                                 }
+                                             ],
+                             "bios":  [
+                                          {
+                                              "Manufacturer":  "American Megatrends International, LLC.",
+                                              "SMBIOSBIOSVersion":  "013",
+                                              "ReleaseDate":  "/Date(1668124800000)/"
+                                          }
+                                      ]
+                         },
+    "windows_hardware_error":  null
+}
